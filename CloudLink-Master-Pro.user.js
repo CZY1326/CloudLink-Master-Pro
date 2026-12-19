@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         CloudLink Master Pro
+// @name:zh-CN   CloudLink Master Pro · 网盘直链解析助手
+// @name:en      CloudLink Master Pro · Cloud Direct-Link Parser
 // @namespace    https://github.com/CZY1326/CloudLink-Master-Pro
-// @version      1.0.3
+// @version      1.1.0
 // @author       Lucian-Cosmo & WorkBuddy
 // @icon         https://raw.githubusercontent.com/CZY1326/CloudLink-Master-Pro/main/docs/assets/icon.png
 // @updateURL    https://raw.githubusercontent.com/CZY1326/CloudLink-Master-Pro/main/CloudLink-Master-Pro.user.js
@@ -9,6 +11,8 @@
 // @homepageURL  https://czy1326.github.io/CloudLink-Master-Pro/
 // @supportURL   https://github.com/CZY1326/CloudLink-Master-Pro/issues
 // @description  CloudLink Master Pro · 网盘直链解析与下载中枢：批量解析百度/阿里/夸克/UC/天翼/123 云盘文件直链（迅雷云盘、移动云盘实验性支持），一键推送 Aria2/Motrix RPC（批量+子目录还原）、Gopeed、IDM、ABDM、cURL、BitComet，或经网页下载页/增强分片下载在浏览器直接保存；支持下载历史、落地批量重命名、百度三通道兜底、夸克/UC 412 自愈与夸克签到领容量。全部逻辑本地运行：无广告、无授权码、无远程配置、不采集数据。
+// @description:zh-CN  网盘直链解析与下载中枢：批量解析百度/阿里/夸克/UC/天翼/123 云盘文件直链（迅雷、移动云盘实验性），一键推送 Aria2/Motrix RPC（批量+子目录还原）、Gopeed、IDM、ABDM、cURL、BitComet，或经网页下载页/增强分片下载在浏览器直接保存；支持下载历史、落地批量重命名、百度三通道兜底、夸克/UC 412 自愈与夸克签到领容量。全部逻辑本地运行：无广告、无授权码、无远程配置、不采集数据。
+// @description:en     Cloud direct-link parser & download hub: batch-resolve direct links for Baidu / Aliyun / Quark / UC / Tianyi / 123 drives (Xunlei and China Mobile experimental), then one-click push to Aria2/Motrix RPC (batch + sub-directory restore), Gopeed, IDM, ABDM, cURL or BitComet, or save in-browser via the download page / enhanced chunked download. Includes download history, batch rename, Baidu triple-fallback, Quark/UC 412 self-healing and Quark check-in for free storage. Everything runs locally: no ads, no license keys, no remote config, no data collection.
 // @license      MIT
 // @match        *://pan.baidu.com/*
 // @match        *://yun.baidu.com/*
@@ -191,7 +195,7 @@
     const APP = {
         name: 'CloudLink Master Pro',
         /* 版本号优先读元数据头，避免双处硬编码不同步 */
-        version: (typeof GM_info !== 'undefined' && GM_info.script && GM_info.script.version) || '1.0.0',
+        version: (typeof GM_info !== 'undefined' && GM_info.script && GM_info.script.version) || '1.1.0',
         prefix: 'dlm'
     };
 

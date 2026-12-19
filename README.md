@@ -6,6 +6,8 @@
 
 > 🌐 项目主页（Cookie 教程 · 报错速查）：<https://czy1326.github.io/CloudLink-Master-Pro/>
 
+> 📌 当前版本 **v1.1.0** · [更新日志 / Release ↗](https://github.com/CZY1326/CloudLink-Master-Pro/releases)
+
 ---
 
 <a id="中文"></a>
@@ -113,6 +115,8 @@ https://github.com/CZY1326/CloudLink-Master-Pro#gopeed-extension
 Everything runs **locally**: no ads, no license keys, no remote config server, no tracking.
 
 > 🌐 Docs site (Cookie guide & troubleshooting): <https://czy1326.github.io/CloudLink-Master-Pro/#english>
+
+> 📌 Current version **v1.1.0** · [Changelog / Releases ↗](https://github.com/CZY1326/CloudLink-Master-Pro/releases)
 
 ### 1. Userscript
 
